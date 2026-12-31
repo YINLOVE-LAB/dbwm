@@ -1,0 +1,7 @@
+# 核心库 / 命令行 / Web / benchmark / 单元测试：仅需要 Python 3.9+ 标准库。
+# 以下两个包仅用于重新生成图表和 DOCX 报告；不重建图表/报告时可以完全不装。
+Pillow>=9.0
+python-docx>=0.9
+
+# 仅连接 MySQL 时需要，默认 SQLite 不需要：
+# pymysql>=1.0
