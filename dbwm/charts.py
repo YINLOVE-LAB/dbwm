@@ -294,7 +294,7 @@ def flow_diagram(path: str, title: str = "") -> str:
         ("② 打开待检测数据库", Palette.blue),
         ("③ HMAC(主键) → 同一分组", Palette.cyan),
         ("④ 读残差符号，每单元一票", Palette.orange),
-        ("⑤ 组内多数票 → chip 软信号", Palette.orange),
+        ("⑤ 组内票差统计 → chip 软信号", Palette.orange),
         ("⑥ 解交织、去白化、软判决", Palette.purple),
         ("⑦ 比对水印：BER 与 p 值", Palette.green),
     ]
@@ -324,7 +324,7 @@ def flow_diagram(path: str, title: str = "") -> str:
                         color=Palette.axis, width=2)
 
     y_from = first_y + 6 * step + box_h / 2
-    y_to = first_y + 1 * step + box_h / 2
+    y_to = first_y + box_h / 2          # 指向提取端第①步（载入元数据），即提取流程的起点
     mid_x = (left + col_w + right) / 2
     c.line(left + col_w + 2, y_from, mid_x, y_from, color=Palette.red, width=2)
     c.line(mid_x, y_from, mid_x, y_to, color=Palette.red, width=2)
